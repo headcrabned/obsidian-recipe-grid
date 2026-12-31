@@ -1,0 +1,155 @@
+{
+ "title": "Lemon Blueberry Loaf",
+ "info": [
+  {
+   "label": "Servings",
+   "value": "8"
+  },
+  {
+   "label": "Total",
+   "value": "over 1¼ hr"
+  }
+ ],
+ "my_notes": [],
+ "warnings": [],
+ "equipment": {
+  "Bowls and pans": [
+   "large bowl",
+   "medium bowl",
+   "small bowl",
+   "9×5-inch loaf pan",
+   "small saucepan"
+  ],
+  "Tools": [
+   "whisk",
+   "pastry brush",
+   "toothpick"
+  ],
+  "Other": [
+   "parchment paper"
+  ]
+ },
+ "notes": [
+  "Keeps 3 days, wrapped, at room temperature."
+ ],
+ "omitted": [],
+ "tables": [
+  {
+   "title": "Lemon Blueberry Loaf",
+   "preheat": "heat oven to **350°F**",
+   "root": {
+    "do": "brush syrup on hot loaf, cool 20 min in pan",
+    "label": "Glaze",
+    "cue": "cool before slicing",
+    "in": [
+     {
+      "do": "scrape into lined loaf pan, bake 55–60 min",
+      "label": "Bake",
+      "cue": "until a toothpick comes out clean; line pan with parchment",
+      "in": [
+       {
+        "do": "fold in gently",
+        "label": "Berries",
+        "in": [
+         {
+          "do": "add and mix",
+          "label": "Flour",
+          "cue": "just until no dry streaks remain; over-mixing makes it tough",
+          "in": [
+           {
+            "do": "stir in",
+            "label": "Milk",
+            "in": [
+             {
+              "do": "beat in eggs one at a time, then zest",
+              "label": "Eggs",
+              "in": [
+               {
+                "do": "beat in large bowl, about 3 min",
+                "label": "Cream",
+                "cue": "until pale and fluffy",
+                "in": [
+                 {
+                  "amt": "½ cup (113 g)",
+                  "name": "unsalted butter, softened"
+                 },
+                 {
+                  "amt": "¾ cup (of 1 cup)",
+                  "name": "sugar"
+                 }
+                ]
+               },
+               {
+                "amt": "2",
+                "name": "large eggs, room temp"
+               },
+               {
+                "amt": "2 tsp",
+                "name": "lemon zest"
+               }
+              ]
+             },
+             {
+              "amt": "½ cup",
+              "name": "whole milk"
+             }
+            ]
+           },
+           {
+            "do": "whisk in medium bowl",
+            "label": "Dry mix",
+            "in": [
+             {
+              "amt": "1½ cups (190 g)",
+              "name": "all-purpose flour"
+             },
+             {
+              "amt": "1½ tsp",
+              "name": "baking powder"
+             },
+             {
+              "amt": "¼ tsp",
+              "name": "kosher salt"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "do": "toss in small bowl",
+          "label": "Coat",
+          "in": [
+           {
+            "amt": "1 cup",
+            "name": "blueberries"
+           },
+           {
+            "amt": "1 Tbsp",
+            "name": "all-purpose flour"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "do": "warm in small saucepan",
+      "label": "Syrup",
+      "cue": "when the loaf is nearly done; until the sugar dissolves",
+      "in": [
+       {
+        "amt": "3 Tbsp",
+        "name": "lemon juice"
+       },
+       {
+        "amt": "¼ cup (of 1 cup)",
+        "name": "sugar"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

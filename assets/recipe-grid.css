@@ -1,0 +1,49 @@
+/* Recipe notes: always full width, whatever "Readable line length" says. */
+.recipe-grid { --file-line-width: 100%; }
+/* start the grid as high as possible */
+.recipe-grid { --heading-spacing: 0.7em; --p-spacing: 0.5rem; }
+.recipe-grid .metadata-container { margin-bottom: 0.4rem; }
+.recipe-grid .metadata-property[data-property-key="cssclasses"],
+.recipe-grid .metadata-properties-heading,
+.recipe-grid .metadata-add-button { display: none; }
+.recipe-grid .callout { margin: 0.4rem 0; padding-block: 8px; }
+.recipe-grid :is(h1, h2, h3) { margin-block: 0.7em 0.3em; }
+.recipe-grid table { margin-block: 0.3em; }
+/* equipment: an ordinary Markdown table, full width, items from the top */
+.recipe-grid table { width: 100%; }
+.recipe-grid td { vertical-align: top; }
+.recipe-grid .rg { --rg-line: var(--background-modifier-border-hover); }
+.rg .rg-wrap { overflow-x: auto; margin: 0 0 6px; }
+.rg table { border-collapse: collapse; width: 100%; margin: 0; font-size: 15px; line-height: 1.3; }
+.rg table :is(td, th) { border: 1px solid var(--rg-line); padding: 6px 9px; white-space: normal; overflow-wrap: normal; min-width: 0; }
+.rg th { text-align: left; font-size: 13px; color: var(--text-muted); border-width: 0 0 2px !important; }
+.rg td.ing { min-width: 130px; max-width: 260px; text-align: left; }
+.rg td.ing .nm { color: var(--text-muted); }
+.rg td.step { min-width: 78px; text-align: center; vertical-align: middle; background: var(--background-modifier-hover) !important; }
+.rg td:is(.blank, .ing, .pre) { background: transparent !important; }
+.rg td.blank { border-width: 0 0 1px !important; }
+.rg td.pre { text-align: center; }
+.rg h2 { margin: 14px 0 4px; }
+.rg .hot { color: var(--text-accent); font-weight: 600; }
+.rg .cue { display: block; margin-top: 5px; color: var(--text-muted); font-size: 0.88em; }
+/* scale control */
+.rg .scale { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 0 0 6px; padding: 8px 0;
+  position: sticky; top: 0; z-index: 2; background: var(--background-primary); }
+.rg .scale label { padding: 5px 14px; border: 1px solid var(--rg-line); border-radius: 6px; cursor: pointer; }
+.rg .scale input { position: absolute; opacity: 0; }
+.rg .scale label:has(input:checked) { background: var(--interactive-accent); color: var(--text-on-accent); }
+.rg .scale label:has(input:focus-visible) { outline: 2px solid var(--text-normal); outline-offset: 2px; }
+.rg:has(input[value="half"]:checked) .q1, .rg:has(input[value="x2"]:checked) .q1, .rg:has(input[value="x3"]:checked) .q1 { display: none; }
+.rg:has(input[value="half"]:checked) .qh, .rg:has(input[value="x2"]:checked) .q2, .rg:has(input[value="x3"]:checked) .q3 { display: inline !important; }
+/* landscape phones */
+@media (max-width: 950px) {
+  .rg table { font-size: 14px; }
+  .rg table :is(td, th) { padding: 5px 6px; }
+  .rg td.ing { min-width: 115px; }
+  .rg td.step { min-width: 66px; }
+  .rg table.full { font-size: 12.5px; }
+  .rg table.full :is(td, th) { padding: 5px 4px; }
+  .rg table.full th { font-size: 12px; }
+  .rg table.full td.ing { min-width: 100px; }
+  .rg table.full td.step { min-width: 60px; }
+}

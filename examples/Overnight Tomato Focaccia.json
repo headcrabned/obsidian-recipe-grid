@@ -1,0 +1,126 @@
+{
+ "title": "Overnight Tomato Focaccia",
+ "info": [
+  {
+   "label": "Total",
+   "value": "overnight + over 2½ hr"
+  }
+ ],
+ "my_notes": [
+  "Came out pale last time, give it the full 30 min (baking time)."
+ ],
+ "warnings": [],
+ "equipment": {
+  "Bowls and pans": [
+   "large bowl",
+   "small bowl",
+   "9×13-inch baking pan"
+  ],
+  "Tools": [
+   "whisk",
+   "spatula",
+   "wire rack"
+  ]
+ },
+ "notes": [],
+ "omitted": [],
+ "tables": [
+  {
+   "title": "Focaccia",
+   "root": {
+    "do": "cool on wire rack 10 min",
+    "label": "Cool",
+    "cue": "before cutting",
+    "in": [
+     {
+      "do": "bake at 450°F 25–30 min",
+      "label": "Bake",
+      "cue": "until deep golden",
+      "in": [
+       {
+        "do": "dimple dough, scatter tomatoes and salt over",
+        "label": "Top",
+        "cue": "dimple with wet fingers, but do not press out the air",
+        "in": [
+         {
+          "do": "tip into pan, turn to coat, cover, let rise",
+          "label": "Rise",
+          "cue": "2–3 hr, until puffy and jiggly; heat oven to 450°F for the last 30 min",
+          "in": [
+           {
+            "do": "drizzle oil over, cover, refrigerate overnight",
+            "label": "Chill",
+            "in": [
+             {
+              "do": "stir in with spatula",
+              "label": "Water",
+              "cue": "until no dry flour remains",
+              "in": [
+               {
+                "do": "whisk in large bowl",
+                "label": "Mix",
+                "in": [
+                 {
+                  "amt": "4 cups (500 g)",
+                  "name": "bread flour"
+                 },
+                 {
+                  "amt": "2 tsp",
+                  "name": "kosher salt"
+                 },
+                 {
+                  "amt": "½ tsp",
+                  "name": "instant yeast"
+                 }
+                ]
+               },
+               {
+                "amt": "2 cups",
+                "name": "lukewarm water"
+               }
+              ]
+             },
+             {
+              "amt": "1 Tbsp (of ¼ cup)",
+              "name": "olive oil"
+             }
+            ]
+           },
+           {
+            "amt": "2 Tbsp (of ¼ cup)",
+            "name": "olive oil, for the 9×13-inch pan"
+           }
+          ]
+         },
+         {
+          "do": "toss in small bowl",
+          "label": "Toss",
+          "cue": "once the dough has risen",
+          "in": [
+           {
+            "amt": "1 pint",
+            "name": "cherry tomatoes, halved"
+           },
+           {
+            "amt": "2",
+            "name": "garlic cloves, sliced"
+           },
+           {
+            "amt": "1 Tbsp (of ¼ cup)",
+            "name": "olive oil"
+           }
+          ]
+         },
+         {
+          "amt": "1 tsp",
+          "name": "flaky salt"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

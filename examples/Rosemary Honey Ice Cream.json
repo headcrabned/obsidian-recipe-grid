@@ -1,0 +1,116 @@
+{
+ "title": "Rosemary Honey Ice Cream",
+ "info": [
+  {
+   "label": "Servings",
+   "value": "6"
+  },
+  {
+   "label": "Total",
+   "value": "overnight + over 5 hr"
+  }
+ ],
+ "my_notes": [],
+ "warnings": [],
+ "equipment": {
+  "Bowls and pans": [
+   "medium saucepan",
+   "medium bowl",
+   "storage container"
+  ],
+  "Tools": [
+   "whisk"
+  ],
+  "Other": [
+   "ice cream maker"
+  ]
+ },
+ "notes": [],
+ "omitted": [],
+ "tables": [
+  {
+   "title": "Ice cream",
+   "root": {
+    "do": "freeze 4 hours",
+    "label": "Freeze",
+    "cue": "before scooping",
+    "in": [
+     {
+      "do": "churn in ice cream maker",
+      "label": "Churn",
+      "in": [
+       {
+        "do": "off heat, stir in; pour into container, chill",
+        "label": "Chill",
+        "cue": "chill overnight",
+        "in": [
+         {
+          "do": "return to saucepan, cook on low, stirring",
+          "label": "Cook",
+          "cue": "until it coats the back of a spoon; do not let it boil",
+          "in": [
+           {
+            "do": "remove rosemary; pour warm cream into yolks",
+            "label": "Temper",
+            "cue": "a little at a time, whisking constantly so eggs don't scramble",
+            "in": [
+             {
+              "do": "add, take off heat, cover, steep 1 hour",
+              "label": "Steep",
+              "in": [
+               {
+                "do": "bring to a bare simmer in medium saucepan",
+                "label": "Heat",
+                "in": [
+                 {
+                  "amt": "2 cups",
+                  "name": "heavy cream"
+                 },
+                 {
+                  "amt": "1 cup",
+                  "name": "whole milk"
+                 }
+                ]
+               },
+               {
+                "amt": "3",
+                "name": "rosemary sprigs"
+               }
+              ]
+             },
+             {
+              "do": "whisk in medium bowl",
+              "label": "Whisk",
+              "cue": "once cream has steeped; until smooth",
+              "in": [
+               {
+                "amt": "5",
+                "name": "egg yolks"
+               },
+               {
+                "amt": "½ cup",
+                "name": "honey"
+               },
+               {
+                "amt": "¼ tsp",
+                "name": "kosher salt"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "amt": "2 Tbsp",
+          "name": "bourbon"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

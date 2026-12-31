@@ -1,0 +1,75 @@
+# Recipe grids for Obsidian
+
+A [Claude Code](https://code.claude.com) skill that turns a recipe into an Obsidian note you can cook from at a glance. Each ingredient is a row, and each box to the right is a step that spans everything it combines.
+
+![Lemon blueberry loaf as a grid in Obsidian](docs/loaf.png)
+
+**The format is Michael Chu's**, from [Cooking for Engineers](https://www.cookingforengineers.com/), where recipes have been drawn this way for years. This project is an independent tribute that brings the idea to Obsidian. It isn't affiliated with the site and contains none of its recipes or code.
+
+## What you get
+
+- **The whole recipe in one view.** Read the first column as prep, then work left to right.
+- **½×, 1×, 2× and 3× buttons** that scale every amount, including those inside steps. Pan sizes, times and temperatures stay put. No plugin needed.
+- **The cues that matter**, such as "just until no dry streaks remain", in smaller type under each step.
+- **Equipment**, listed for a single batch.
+- **The original recipe**, word for word, at the bottom and linked to its source.
+- **Two checks.** Code compares amounts, times and ingredients with the original, then a second Claude pass cooks through the grid looking for mistakes. If problems remain, no note is written. It can still get things wrong, which is why the original stays in the note.
+
+<img src="docs/phone.png" width="600" alt="Tomato focaccia grid at the width of a phone held sideways">
+
+## Install
+
+You need Claude Code, Python 3.9 or later, and Obsidian.
+
+```
+git clone https://github.com/headcrabned/obsidian-recipe-grid ~/.claude/skills/obsidian-recipe-grid
+```
+
+Close Obsidian, then run this with your own vault and the folder you want recipes in:
+
+```
+python3 ~/.claude/skills/obsidian-recipe-grid/scripts/install.py ~/path/to/vault "Recipes"
+```
+
+That installs one CSS snippet and turns it on. To do it by hand, copy `assets/recipe-grid.css` into `.obsidian/snippets/` in your vault and enable it under Settings > Appearance > CSS snippets. Do this on each device if your snippets don't sync.
+
+## Use
+
+Ask Claude Code, for example:
+
+> Save this to Obsidian: https://example.com/banana-bread
+
+You can also paste a recipe, or point it at a note you already have. Your original note is only read, never changed.
+
+It works without a chat too:
+
+```
+python3 ~/.claude/skills/obsidian-recipe-grid/scripts/convert.py "https://example.com/banana-bread"
+```
+
+A recipe takes about 15 to 60 seconds and counts toward your Claude usage.
+
+### Browser button (Linux)
+
+Some sites block downloads. The button reads the page you have open instead:
+
+```
+python3 ~/.claude/skills/obsidian-recipe-grid/scripts/install_button.py
+```
+
+Open the page it names and drag the button to your bookmarks bar. Tested with Firefox.
+
+## Good to know
+
+- Tested on Linux, with Obsidian on the desktop. The phone layout has only been checked at phone size on a desktop.
+- The buttons don't remember their setting: a note opens at 1×.
+- Recipes on the web belong to their authors. Notes keep the source link and full text for your own use, so think before publishing them.
+- The recipes in `examples/` were written for this project's tests and haven't been kitchen-tested.
+
+## Development
+
+`python3 tests/run.py` runs the quick tests. `python3 tests/test_review.py` checks the reviewer and calls Claude. The rules Claude follows are in [`references/guide.md`](references/guide.md).
+
+## License
+
+[MIT](LICENSE). The license covers this code, not the recipes you convert.
