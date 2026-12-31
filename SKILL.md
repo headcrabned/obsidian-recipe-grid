@@ -56,4 +56,4 @@ Don't edit the grid's HTML. Change the JSON (the converter keeps one per note in
 
 ## Browser button (optional, Linux)
 
-`python3 scripts/install_button.py` registers `recipe:` links and writes a page with a bookmark for the user to drag to their bookmarks bar. It reads the recipe from the open page, so it works on sites that block downloads or need a login. Results arrive as desktop notifications.
+`python3 scripts/install_button.py` registers `recipe:` links and writes a page with a bookmark for the user to drag to their bookmarks bar. It reads the recipe from the open page, so it works on sites that block downloads or need a login. A terminal window shows its progress. It uses the folder saved at setup, so run this again if that folder changes.

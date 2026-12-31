@@ -31,7 +31,7 @@ Close Obsidian, then run this with your own vault and the folder you want recipe
 python3 ~/.claude/skills/obsidian-recipe-grid/scripts/install.py ~/path/to/vault "Recipes"
 ```
 
-That installs one CSS snippet and turns it on. To do it by hand, copy `assets/recipe-grid.css` into `.obsidian/snippets/` in your vault and enable it under Settings > Appearance > CSS snippets. Do this on each device if your snippets don't sync.
+That installs one CSS snippet, turns it on and remembers the folder. If you skip this step, Claude asks for your vault and folder the first time you convert something. To do it by hand, copy `assets/recipe-grid.css` into `.obsidian/snippets/` in your vault and enable it under Settings > Appearance > CSS snippets. Do this on each device if your snippets don't sync.
 
 ## Use
 
@@ -58,6 +58,15 @@ python3 ~/.claude/skills/obsidian-recipe-grid/scripts/install_button.py
 ```
 
 Open the page it names and drag the button to your bookmarks bar. Tested with Firefox.
+
+How it works:
+
+1. The button is a bookmark holding a little JavaScript ([`bookmarklet.js`](scripts/bookmarklet.js)). Pressed on a recipe page, it reads the page's recipe data, or else the text you selected or the visible text.
+2. It opens a `recipe:` link with that text inside. Your browser asks once per site before allowing this.
+3. The installer registered `recipe:` links to [`button.py`](scripts/button.py) on your computer, which runs the same converter as the skill. The text goes to Claude and nowhere else.
+4. A small terminal window shows each stage and what the checks found, then a notification says where things ended up. Closing the window cancels the conversion.
+
+New notes land in the folder you gave `install.py`. If you change that folder, run `install_button.py` again.
 
 ## Good to know
 

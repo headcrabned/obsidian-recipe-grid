@@ -19,4 +19,9 @@ assert message(0, "wrote /v/Recipes/Miso Soup.md after 1 fix round(s)\n", "") ==
 assert message(3, "NOT A RECIPE: a news article\n", "") == ("Not a recipe", "a news article. Nothing was saved.")
 assert message(1, "", "Traceback\nalready converted: /v/Miso Soup.md\n")[0] == "Already in your recipes"
 for a, b in (("# Moist Banana Bread Recipe\nx", "Moist Banana Bread"), ("# Mac &amp; Cheese (with Video)\n", "Mac & Cheese"), ("# Recipe\n", "Recipe"), ("# None\n", None), ("Bread\n", None)): assert page_title(a) == b, (a, page_title(a))
+import tempfile
+from button import claim, plain
+assert plain("a\x1b]0;x\x07b\r\x9bc\nd é½") == "a]0;xbc\nd é½"
+with tempfile.TemporaryDirectory() as d:
+    d = Path(d); (d / "job.json").write_text("{}"); assert claim(d) == {} and claim(d) is None  # only one of window and fallback converts
 print("button: links, recipe test, titles and messages pass")
