@@ -1,6 +1,6 @@
 # Recipe grids for Obsidian
 
-A [Claude Code](https://code.claude.com) skill that turns a recipe into an Obsidian note you can cook from at a glance. Each ingredient is a row, and each box to the right is a step that spans everything it combines.
+A [Claude Code](https://code.claude.com) skill that turns a recipe into an Obsidian note you can cook from at a glance. Each ingredient is a row, and each box to the right is a step that spans everything it combines. **It's laid out to be readable on a phone held sideways as well as on a desktop.**
 
 ![Lemon blueberry loaf as a grid in Obsidian](docs/loaf.png)
 
@@ -9,11 +9,14 @@ A [Claude Code](https://code.claude.com) skill that turns a recipe into an Obsid
 ## What you get
 
 - **The whole recipe in one view.** Read the first column as prep, then work left to right.
+- **Fits a sideways phone.** Grids are kept to seven steps across, with tighter spacing and smaller type on small screens, so you can cook from the phone on your counter.
 - **½×, 1×, 2× and 3× buttons** that scale every amount, including those inside steps. Pan sizes, times and temperatures stay put. No plugin needed.
 - **The cues that matter**, such as "just until no dry streaks remain", in smaller type under each step.
 - **Equipment**, listed for a single batch.
 - **The original recipe**, word for word, at the bottom and linked to its source.
 - **Two checks.** Code compares amounts, times and ingredients with the original, then a second Claude pass cooks through the grid looking for mistakes. If problems remain, no note is written. It can still get things wrong, which is why the original stays in the note.
+
+At the width of a phone held sideways:
 
 <img src="docs/phone.png" width="600" alt="Tomato focaccia grid at the width of a phone held sideways">
 
@@ -31,7 +34,21 @@ Close Obsidian, then run this with your own vault and the folder you want recipe
 python3 ~/.claude/skills/obsidian-recipe-grid/scripts/install.py ~/path/to/vault "Recipes"
 ```
 
-That installs one CSS snippet, turns it on and remembers the folder. If you skip this step, Claude asks for your vault and folder the first time you convert something. To do it by hand, copy `assets/recipe-grid.css` into `.obsidian/snippets/` in your vault and enable it under Settings > Appearance > CSS snippets. Do this on each device if your snippets don't sync.
+That installs one CSS snippet, turns it on and remembers the folder. If you skip this step, Claude asks for your vault and folder the first time you convert something. To do it by hand, copy `assets/recipe-grid.css` into `.obsidian/snippets/` in your vault and enable it under Settings > Appearance > CSS snippets. Each device needs the snippet, so set up your phone too.
+
+### On your phone (Android, iPhone, iPad)
+
+If you use Obsidian Sync with **Themes and snippets** and **Appearance** turned on, the snippet should arrive by itself. Check that `recipe-grid` is on under Settings > Appearance > CSS snippets.
+
+Otherwise, the easiest way is the community plugin [CSS Editor](https://github.com/Zachatoo/obsidian-css-editor), because phones usually hide the `.obsidian` folder:
+
+1. On your phone, open [recipe-grid.css](https://raw.githubusercontent.com/headcrabned/obsidian-recipe-grid/main/assets/recipe-grid.css) and copy all of it.
+2. In Obsidian, go to Settings > Community plugins > Browse, then install and enable **CSS Editor**.
+3. Open the command palette, run **CSS Editor: Create CSS snippet**, and name it `recipe-grid`.
+4. Paste the CSS into the file that opens.
+5. Under Settings > Appearance > CSS snippets, make sure `recipe-grid` is on.
+
+**Android without a plugin:** use a file manager that can show hidden files. Put `recipe-grid.css` in `.obsidian/snippets/` inside your vault, creating `snippets` if it's missing. Then go to Settings > Appearance > CSS snippets, tap **Reload snippets** and turn it on. The iPhone's Files app doesn't show `.obsidian`, so use the plugin there.
 
 ## Use
 

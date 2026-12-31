@@ -17,7 +17,7 @@ Paths below are relative to this skill's folder. Run the scripts by absolute pat
 python3 scripts/install.py /path/to/vault "Recipes"
 ```
 
-It installs the CSS snippet, switches it on and remembers the folder. Obsidian should be closed, or it may undo the switch; the user can also turn on `recipe-grid` under Settings > Appearance > CSS snippets. Snippets may not sync, so each device can need this once.
+It installs the CSS snippet, switches it on and remembers the folder. Obsidian should be closed, or it may undo the switch; the user can also turn on `recipe-grid` under Settings > Appearance > CSS snippets. Snippets may not sync, so each device can need this once. For Android and iOS, follow "On your phone" in `README.md`.
 
 ## Convert a recipe
 
